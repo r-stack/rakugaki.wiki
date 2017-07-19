@@ -2,6 +2,7 @@
 
 # Concept
 
+# [Spec]
 
 # 開発環境
 
@@ -14,7 +15,7 @@
 ## コード指針
 
 1. ES6で書く
-2. tabstopは半角スペース4つ
+2. tabstopは半角スペース4つ(tab文字は使わない)
 3. Encodingはutf-8
 4. 改行コードはLF 
 
