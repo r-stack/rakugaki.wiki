@@ -2,7 +2,7 @@
 
 # Concept
 
-# [Spec]
+# [Spec](spec)
 
 # 開発環境
 
